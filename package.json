@@ -1,2 +1,5 @@
 { "name": "clase09-ci", "version": "1.0.0",
-  "scripts": { "test": "node app.test.js" } }
+  "scripts": {
+    "test": "node app.test.js" 
+  }
+}
